@@ -1,0 +1,96 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background image + blue gradient overlay */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Replace 'weather-bg image.png' with your own */
+  background: 
+    linear-gradient(135deg, rgba(173, 216, 230, 0.8), rgba(30, 64, 175, 0.8)), 
+    url("./weather bg image.png") no-repeat center center/cover;
+
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Container box */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  animation: glow 2s infinite alternate;
+}
+
+/* Blue Glow Effect */
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff, 0 0 20px #38bdf8; }
+  to { text-shadow: 0 0 20px #fff, 0 0 30px #1e40af; }
+}
+
+/* Input */
+input {
+  padding: 10px;
+  width: 70%;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  text-align: center;
+  background: #e0f2fe;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #38bdf8;  /* light blue */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #1e40af; /* dark blue */
+  transform: scale(1.1) rotate(-3deg);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+/* Result box */
+#result {
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+  min-height: 40px;
+  transition: all 0.3s ease-in-out;
+}
